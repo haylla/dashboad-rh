@@ -3,11 +3,19 @@ interface KpiCardProps {
   valor: string | number;
 }
 
-export default function KpiCard({ titulo, valor }: KpiCardProps) {
+export default function KpiCard({
+  titulo,
+  valor,
+}: KpiCardProps) {
   return (
-    <div className="bg-white shadow-md rounded-2xl p-6">
-      <h3 className="text-gray-500 text-sm">{titulo}</h3>
-      <p className="text-2xl font-bold mt-2">{valor}</p>
+    <div className="rounded-xl border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md">
+      <p className="text-sm font-medium text-slate-500">
+        {titulo}
+      </p>
+
+      <p className="mt-3 text-3xl font-bold tracking-tight text-slate-900">
+        {valor}
+      </p>
     </div>
   );
 }
